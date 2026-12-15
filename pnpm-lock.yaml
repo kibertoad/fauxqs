@@ -10,13 +10,13 @@ importers:
     dependencies:
       '@aws-sdk/client-s3':
         specifier: ^3.1053.0
-        version: 3.1186.0
+        version: 3.1187.0
       '@aws-sdk/client-sns':
         specifier: ^3.1053.0
-        version: 3.1186.0
+        version: 3.1187.0
       '@aws-sdk/client-sqs':
         specifier: ^3.1053.0
-        version: 3.1186.0
+        version: 3.1187.0
       '@fastify/cors':
         specifier: ^11.2.0
         version: 11.4.3
@@ -35,13 +35,13 @@ importers:
     devDependencies:
       '@aws-sdk/s3-presigned-post':
         specifier: ^3.997.0
-        version: 3.1186.0
+        version: 3.1187.0
       '@aws-sdk/s3-request-presigner':
         specifier: ^3.993.0
-        version: 3.1186.0
+        version: 3.1187.0
       '@message-queue-toolkit/s3-payload-store':
         specifier: ^4.0.0
-        version: 4.0.2(@aws-sdk/client-s3@3.1186.0)(@message-queue-toolkit/core@25.5.0(zod@4.4.3))
+        version: 4.0.2(@aws-sdk/client-s3@3.1187.0)(@message-queue-toolkit/core@25.5.0(zod@4.4.3))
       '@types/node':
         specifier: ^25.2.3
         version: 25.9.1
@@ -70,16 +70,16 @@ packages:
     resolution: {integrity: sha512-ZyhZXsDqSDjJaOeg5w22mjeJK0bb9W2zWURxyDBCBxO1IoaAmKfZtbldEsjZn4TdCYojcfTP2Ei/4gBmma9RzA==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/client-s3@3.1186.0':
-    resolution: {integrity: sha512-W1cFauCb/lz1tWgvt01jHex8Ro2hOBAAdHrxjg8eeqdPWzZxncZAtC0Kl5FUOMmWkAll79K00w1p8n2CH1bM1A==}
+  '@aws-sdk/client-s3@3.1187.0':
+    resolution: {integrity: sha512-KGqpN9qpleEd/M5VgPfBdevubhOaXyHn+50KpNOMcoNty/VaCt4QCbrtvGlq10fmmuU55rm5HVSvbj+0k03s+Q==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/client-sns@3.1186.0':
-    resolution: {integrity: sha512-HTRW/Z+/dVA00O6gVidMUWOYwrvOoyx4p61yo1B7mhE6pTX7g4hFlHxpX5gg5WoWqPSgegg9Dc6llARwVIuI/w==}
+  '@aws-sdk/client-sns@3.1187.0':
+    resolution: {integrity: sha512-fJiFpEm/CkwIIkuWgidloWoMP/RBek3cgTeNA1KE98SlJcRzOufCBVT1nXS5tM5AN7vLx0TvfkOMK93ph4yrdg==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/client-sqs@3.1186.0':
-    resolution: {integrity: sha512-qTo6XMXK+n/VE1PlOuVOADyjwNw7ERL4v4S+ylkEqhu4L3ycya7FsdokrOvqy/0HvYnrHJglfhwxl9HXWX/RrA==}
+  '@aws-sdk/client-sqs@3.1187.0':
+    resolution: {integrity: sha512-+aLADf0nGDlZ3O7q2ZQUzIiANDB5WYyj3RxOSgAF2VlXht4QpbhC5zo2YiHRHBs36HXqgLqiHTF5+DeirV7h6w==}
     engines: {node: '>=20.0.0'}
 
   '@aws-sdk/core@3.981.3':
@@ -130,12 +130,12 @@ packages:
     resolution: {integrity: sha512-e9lyMp9sAlqvgrg6MAx01f0ydpVeXNAKFVLFnnX6yqj9PF2QhHv9kSFilJBKDUD++qJITCMl7MohN98FbOjPRQ==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/s3-presigned-post@3.1186.0':
-    resolution: {integrity: sha512-uLsH7MFBGJK7qjgaQpAhELxFixTdfdIoG8LE15t6GWz1HBTzSM0SfvHIyo6IM76G6HBMUPgNJmydu29baBK8rw==}
+  '@aws-sdk/s3-presigned-post@3.1187.0':
+    resolution: {integrity: sha512-kmapuc7qcP3ZNpxw5fNg8rCNqbYzcit7eLPFAaY7tNun0p8/61qP5KLISl0YHl41GTvAO6QdM1JlbJGhPII04w==}
     engines: {node: '>=20.0.0'}
 
-  '@aws-sdk/s3-request-presigner@3.1186.0':
-    resolution: {integrity: sha512-T1LWXU3itwCxqOy9jXBhkkhvCdSFc0CCnrT9ge970R0ZWp09DZalmoDCw57MjfNwYxhxRcDY/Q0bcRZzejbWUw==}
+  '@aws-sdk/s3-request-presigner@3.1187.0':
+    resolution: {integrity: sha512-BKiYFYdUuOawzcvobebodxk5eGq2tsLp/ue698TEKJS5AocQeylLBaVJUztm3Wumb/1B5V/blbWLaaa2GCW3ww==}
     engines: {node: '>=20.0.0'}
 
   '@aws-sdk/signature-v4-multi-region@3.996.53':
@@ -1352,7 +1352,7 @@ snapshots:
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/client-s3@3.1186.0':
+  '@aws-sdk/client-s3@3.1187.0':
     dependencies:
       '@aws-sdk/checksums': 3.1002.8
       '@aws-sdk/core': 3.981.3
@@ -1366,7 +1366,7 @@ snapshots:
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/client-sns@3.1186.0':
+  '@aws-sdk/client-sns@3.1187.0':
     dependencies:
       '@aws-sdk/core': 3.981.3
       '@aws-sdk/credential-provider-node': 3.972.101
@@ -1377,7 +1377,7 @@ snapshots:
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/client-sqs@3.1186.0':
+  '@aws-sdk/client-sqs@3.1187.0':
     dependencies:
       '@aws-sdk/core': 3.981.3
       '@aws-sdk/credential-provider-node': 3.972.101
@@ -1511,9 +1511,9 @@ snapshots:
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/s3-presigned-post@3.1186.0':
+  '@aws-sdk/s3-presigned-post@3.1187.0':
     dependencies:
-      '@aws-sdk/client-s3': 3.1186.0
+      '@aws-sdk/client-s3': 3.1187.0
       '@aws-sdk/core': 3.981.3
       '@aws-sdk/types': 3.975.2
       '@smithy/core': 3.42.0
@@ -1521,7 +1521,7 @@ snapshots:
       '@smithy/types': 4.21.0
       tslib: 2.9.1
 
-  '@aws-sdk/s3-request-presigner@3.1186.0':
+  '@aws-sdk/s3-request-presigner@3.1187.0':
     dependencies:
       '@aws-sdk/core': 3.981.3
       '@aws-sdk/signature-v4-multi-region': 3.996.53
@@ -1650,9 +1650,9 @@ snapshots:
       toad-cache: 3.7.4
       zod: 4.4.3
 
-  '@message-queue-toolkit/s3-payload-store@4.0.2(@aws-sdk/client-s3@3.1186.0)(@message-queue-toolkit/core@25.5.0(zod@4.4.3))':
+  '@message-queue-toolkit/s3-payload-store@4.0.2(@aws-sdk/client-s3@3.1187.0)(@message-queue-toolkit/core@25.5.0(zod@4.4.3))':
     dependencies:
-      '@aws-sdk/client-s3': 3.1186.0
+      '@aws-sdk/client-s3': 3.1187.0
       '@message-queue-toolkit/core': 25.5.0(zod@4.4.3)
 
   '@message-queue-toolkit/schemas@7.2.1(zod@4.4.3)':
